@@ -1,0 +1,16 @@
+# Compile of counter_demo.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 10:11:42 on Jun 04,2026
+# Loading work.testbench
+# Loading work.counter_demo
+add wave -position insertpoint  \
+sim:/testbench/b \
+sim:/testbench/clk \
+sim:/testbench/rst_n
+run
+quit -sim
+# End time: 10:54:35 on Jun 04,2026, Elapsed time: 0:42:53
+# Errors: 0, Warnings: 2
